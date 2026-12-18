@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menopause Health Companion | 更年期健康伙伴</title>
+<meta name="description" content="Bilingual, evidence-informed education on perimenopause and menopause for women in Malaysia: stages, symptoms, treatment choices, long-term health and doctor-visit preparation.">
+<style>
+:root{--ink:#22313d;--muted:#56676d;--line:#dbe4e1;--paper:#f6f7f4;--card:#fff;--teal:#245c61;--teal2:#e3f0ec;--plum:#6f5a80;--plum2:#efe9f3;--amber:#a86a24;--amber2:#fff6e6;--red:#a3324a;--red2:#fff0f2;--green:#2f6b45;--green2:#e8f4ec;
+font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body{margin:0;line-height:1.6}
+a{color:#16596f}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #e0a43a;outline-offset:2px}
+header{background:linear-gradient(120deg,#244f57 0%,#3d6168 45%,#6f5a80 100%);color:#fff;padding:1.6rem max(1rem,calc((100% - 1080px)/2)) 2.2rem}
+.top{display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap;font-size:.9rem;opacity:.95}
+.lang button{background:transparent;color:#fff;border:1px solid #ffffff80;border-radius:999px;padding:.35rem .85rem;cursor:pointer;font:inherit}
+.lang button[aria-pressed=true]{background:#fff;color:var(--teal);font-weight:650}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);margin:.9rem 0 .2rem;letter-spacing:-.01em}
+.tag{font-size:1.1rem;opacity:.92;margin:0}
+main{max-width:1080px;margin:auto;padding:1rem}
+.safety{display:flex;gap:.8rem;align-items:flex-start;background:var(--red2);border:1px solid #efc9d0;border-left:6px solid var(--red);border-radius:12px;padding:.9rem 1rem;margin-top:-1.4rem;position:relative}
+.safety strong{color:var(--red)}
+nav{display:flex;gap:.4rem;flex-wrap:wrap;margin:1.1rem 0 .4rem;position:sticky;top:0;background:var(--paper);padding:.5rem 0;z-index:5}
+nav button{cursor:pointer;border:1px solid #b9cfca;border-radius:10px;padding:.55rem .85rem;background:#fff;color:var(--teal);font:inherit;font-weight:600}
+nav button:hover{background:var(--teal2)}nav button[aria-selected=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.2rem 1.3rem;margin:.9rem 0}
+.card h2{margin:.1rem 0 .5rem;font-size:1.35rem}.card h3{margin:.9rem 0 .3rem;font-size:1.08rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.9rem}
+.msg{border:1px solid var(--line);border-radius:14px;padding:1rem;background:#fff}
+.msg b{display:block;margin-bottom:.25rem}
+.msg.red{background:var(--red2);border-color:#efc9d0}.msg.amber{background:var(--amber2);border-color:#f0dcb6}.msg.teal{background:var(--teal2);border-color:#c4ddd6}.msg.plum{background:var(--plum2);border-color:#dccfe5}
+.muted{color:var(--muted)}.small{font-size:.9rem}
+.note{border-left:5px solid var(--amber);background:var(--amber2);padding:.8rem 1rem;border-radius:8px;margin:.8rem 0}
+.warn{border-left:5px solid var(--red);background:var(--red2);padding:.8rem 1rem;border-radius:8px;margin:.8rem 0}
+.ok{border-left:5px solid var(--green);background:var(--green2);padding:.8rem 1rem;border-radius:8px;margin:.8rem 0}
+label{display:block;font-weight:600;margin:.7rem 0 .25rem}
+select,input[type=number],input[type=date],textarea{width:100%;padding:.55rem .6rem;border:1px solid #b9c9c6;border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:90px}
+.btn{cursor:pointer;border:1px solid var(--teal);border-radius:10px;padding:.6rem 1rem;background:var(--teal);color:#fff;font:inherit;font-weight:650;margin:.3rem .4rem .3rem 0}
+.btn.alt{background:#fff;color:var(--teal)}.btn.danger{background:#fff;color:var(--red);border-color:var(--red)}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chk{display:flex;gap:.6rem;align-items:flex-start;font-weight:500;margin:.35rem 0;padding:.45rem .6rem;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer}
+.chk input{margin-top:.3rem;width:1.1rem;height:1.1rem}
+.rate{display:grid;grid-template-columns:minmax(170px,1.3fr) 2fr;gap:.5rem;align-items:center;padding:.45rem 0;border-bottom:1px solid #edf1ef}
+.seg{display:flex;flex-wrap:wrap;gap:.25rem}.seg button{flex:1;min-width:56px;cursor:pointer;border:1px solid #c5d4d1;background:#fff;border-radius:8px;padding:.35rem .3rem;font:inherit;font-size:.85rem;color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--plum);color:#fff;border-color:var(--plum)}
+.bar{height:.75rem;border-radius:99px;background:#e9eeec;overflow:hidden}.bar i{display:block;height:100%;background:var(--plum)}
+.domain{margin:.6rem 0}
+table{width:100%;border-collapse:collapse;font-size:.94rem}th,td{border-bottom:1px solid #e3e9e7;padding:.55rem;text-align:left;vertical-align:top}th{background:#f1f5f3}
+.scroll{overflow-x:auto}.scroll table{min-width:640px}
+.med{border:1px solid var(--line);border-radius:14px;padding:1rem;background:#fff}
+.med .form{height:74px;border-radius:11px;background:var(--plum2);display:flex;align-items:center;justify-content:center;gap:.6rem;color:#5b4469;font-weight:700;font-size:.9rem}
+.med .shape{border:3px solid #9c7a91;background:#fff;border-radius:7px;padding:.4rem .6rem}.med .pill{border-radius:30px}
+.chip{display:inline-block;background:var(--teal2);color:#21574d;border-radius:10px;padding:.1rem .55rem;font-size:.8rem;margin:.4rem 0}
+.flip{perspective:900px}.flip button{all:unset;display:block;width:100%;cursor:pointer;box-sizing:border-box;min-height:150px;border:1px solid var(--line);border-radius:14px;padding:1rem;background:#fff}
+.flip button[aria-expanded=true]{background:var(--green2);border-color:#bfdcc8}
+.flip .q{font-weight:650}.flip .hint{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+svg.chart{width:100%;height:auto;background:#fbfcfb;border:1px solid var(--line);border-radius:12px}
+.legend{display:flex;gap:1rem;flex-wrap:wrap;font-size:.85rem}.legend span::before{content:"";display:inline-block;width:.8rem;height:.25rem;margin-right:.35rem;vertical-align:middle;background:var(--c)}
+.entry{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid #eef2f0;padding:.35rem 0;font-size:.93rem}
+pre#summary{white-space:pre-wrap;background:var(--teal2);padding:1rem;border-radius:10px;font:inherit;font-size:.93rem}
+.lifegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.8rem}.life{padding:1rem;background:#fff;border:1px solid var(--line);border-radius:14px}.life svg{width:100%;height:76px}
+details{border:1px solid var(--line);border-radius:12px;padding:.6rem .9rem;background:#fff;margin:.5rem 0}summary{cursor:pointer;font-weight:650}
+footer{padding:2rem 1rem;text-align:center;color:var(--muted);font-size:.9rem}
+.help{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.6rem}
+.help div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem}
+.help b{display:block;font-size:1.15rem;color:var(--teal)}
+@media (max-width:640px){.rate{grid-template-columns:1fr}nav{position:static}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@media print{header,nav,.safety,.noprint,footer,#evidence{display:none!important}main{padding:0}.card{border:none}body{background:#fff}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><span id="kicker"></span><span class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">English</button> <button type="button" data-lang="zh">简体中文</button></span></div>
+  <h1 id="title"></h1>
+  <p class="tag" id="tagline"></p>
+</header>
+<main>
+  <div class="safety" role="note"><span aria-hidden="true">⚠️</span><div id="safety"></div></div>
+  <nav id="nav" role="tablist" aria-label="Sections"></nav>
+  <section id="content" aria-live="polite"></section>
+  <section class="card" id="evidence"></section>
+</main>
+<footer id="footer"></footer>
+<script>
+"use strict";
+/* ---------- storage (works offline and inside sandboxed pages) ---------- */
+const mem={};
+const store={get(k,d){try{const v=localStorage.getItem('meno4_'+k);return v===null?(k in mem?mem[k]:d):JSON.parse(v)}catch(e){return k in mem?mem[k]:d}},
+ set(k,v){mem[k]=v;try{localStorage.setItem('meno4_'+k,JSON.stringify(v))}catch(e){}},
+ del(k){delete mem[k];try{localStorage.removeItem('meno4_'+k)}catch(e){}}};
+let lang=store.get('lang','en'), tab=store.get('tab','start');
+const T=(en,zh)=>lang==='zh'?zh:en;
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const today=()=>new Date().toISOString().slice(0,10);
+
+const TABS=[['start','Start here','从这里开始'],['stage','Which stage am I in?','我处于哪个阶段？'],['symptoms','Symptom snapshot','症状速评'],['journal','Daily journal','每日日记'],['treat','Treatment choices','治疗选择'],['health','Long-term health','长期健康'],['myths','Myths and facts','误区与事实'],['visit','Doctor visit','就诊准备']];
+
+/* ---------- shell ---------- */
+function shell(){
+  document.documentElement.lang=lang==='zh'?'zh-CN':'en';
+  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
+  $('kicker').textContent=T('Evidence-informed · Bilingual · Your entries stay on this device','循证 · 双语 · 记录只保存在本设备');
+  $('title').textContent=T('Menopause Health Companion','更年期健康伙伴');
+  $('tagline').textContent=T('Understand · Prepare · Decide · Thrive','认识 · 准备 · 决策 · 健康生活');
+  $('safety').innerHTML=T('<strong>Get help now</strong> for chest pain, sudden breathlessness, one-sided weakness or slurred speech, a painful swollen leg, or heavy bleeding (call 999). <strong>See a doctor soon</strong> for any bleeding after your periods have stopped for 12 months, bleeding between periods or after sex, or a new breast lump. This site is education, not diagnosis or treatment.',
+   '<strong>立即求助</strong>：胸痛、突然呼吸困难、单侧无力或口齿不清、单腿肿痛或大量出血（拨打 999）。<strong>尽快就医</strong>：停经满12个月后任何出血、经间期或性交后出血、新发乳房肿块。本网站仅供健康教育，不能代替诊断或治疗。');
+  $('nav').innerHTML=TABS.map(x=>`<button type="button" role="tab" aria-selected="${tab===x[0]}" data-tab="${x[0]}">${T(x[1],x[2])}</button>`).join('');
+  $('evidence').innerHTML=evidence();
+  $('footer').textContent=T('Menopause Health Companion · Educational prototype v0.4 · Content reviewed 18 December 2026 · Prepared by Prof. Dr. Boon-How Chew, Family Medicine, Universiti Putra Malaysia',
+   '更年期健康伙伴 · 教育原型 v0.4 · 内容审阅日期：2026年12月18日 · 编写：周文豪教授，马来西亚博特拉大学家庭医学系');
+}
+function render(){shell();const f=VIEWS[tab]||VIEWS.start;$('content').innerHTML=f();if(AFTER[tab])AFTER[tab]();}
+function go(t){tab=t;store.set('tab',t);render();$('nav').scrollIntoView({behavior:'smooth',block:'start'});}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b&&b.closest('#nav')){go(b.dataset.tab);return}
+ const l=e.target.closest('[data-lang]');if(l){lang=l.dataset.lang;store.set('lang',lang);render();return}
+ const g=e.target.closest('[data-go]');if(g){go(g.dataset.go)}});
+
+const card=(h,body,cls='')=>`<article class="card ${cls}"><h2>${h}</h2>${body}</article>`;
+
+/* ---------- 1. Start here ---------- */
+const KEY=[
+ ['teal','Menopause is a stage, not an illness','更年期是人生阶段，不是疾病','It is confirmed after 12 months without a period. The years of change before it (perimenopause) often start in the 40s and can last several years.','连续12个月没有月经即可确认绝经。之前的过渡期（围绝经期）常在40多岁开始，可持续数年。'],
+ ['teal','Women aged 45+ with typical symptoms usually do not need a blood test','45岁以上且症状典型者通常无需抽血确诊','Diagnosis is based on your age, period pattern and symptoms. Tests are useful when symptoms start before 45.','诊断主要依据年龄、月经变化和症状。45岁前出现症状时，检查才更有帮助。'],
+ ['red','Periods stopping before 40 needs medical review','40岁前停经须就医','This may be premature ovarian insufficiency. Hormone treatment is usually advised until about age 51 to protect bones and heart, unless there is a reason not to.','这可能是卵巢早衰。如无禁忌，通常建议使用激素治疗至约51岁，以保护骨骼和心脏。'],
+ ['amber','You can still get pregnant in perimenopause','围绝经期仍可能怀孕','Keep using contraception until 2 years after your last period if under 50, or 1 year if 50 or over. Hormone therapy is not contraception.','50岁前：末次月经后继续避孕2年；50岁或以上：继续避孕1年。更年期激素治疗不能避孕。'],
+ ['plum','Effective treatments exist','有效的治疗是存在的','Hormone therapy is the most effective treatment for hot flushes and night sweats. Non-hormonal medicines and menopause-specific CBT also help.','激素治疗是缓解潮热和盗汗最有效的方法。非激素药物及针对更年期的认知行为治疗也有帮助。'],
+ ['plum','Benefits and risks are personal','获益与风险因人而异','For healthy women under 60 or within 10 years of their last period, the benefits of hormone therapy for troublesome symptoms usually outweigh the risks.','对于60岁以下或绝经不满10年的健康女性，激素治疗缓解困扰症状的获益通常大于风险。'],
+ ['teal','Vaginal and bladder symptoms are common and treatable','阴道及膀胱症状常见且可治疗','They often worsen over time without treatment. Moisturisers, lubricants and low-dose vaginal oestrogen are safe and effective for most women.','如不治疗，这些症状往往逐渐加重。阴道保湿剂、润滑剂和低剂量阴道雌激素对大多数女性安全有效。'],
+ ['red','Bleeding after menopause is never normal','绝经后出血绝不正常','Any bleeding 12 months or more after your last period, or unexpected bleeding on hormone therapy after the first 3–6 months, must be checked.','末次月经12个月以后的任何出血，或开始激素治疗3–6个月后仍有意外出血，都必须检查。'],
+ ['green','Midlife is the time to protect heart and bones','中年是保护心脏与骨骼的关键期','Check blood pressure, cholesterol and blood sugar; stay active with strength training; stop smoking. Diabetes and heart disease are common in Malaysia.','检查血压、胆固醇和血糖；坚持运动和力量训练；戒烟。糖尿病和心脏病在马来西亚很常见。']];
+const VIEWS={},AFTER={};
+VIEWS.start=()=>card(T('Nine messages every woman should know','每位女性都应知道的九个要点'),
+ `<p class="muted">${T('Start with these, then use the tools in each section to prepare for a conversation with your doctor.','先了解这些要点，再使用各部分的工具为就诊做好准备。')}</p><div class="grid">${KEY.map(k=>`<div class="msg ${k[0]}"><b>${T(k[1],k[2])}</b>${T(k[3],k[4])}</div>`).join('')}</div>`)
+ +card(T('What would you like to do?','您想做什么？'),`<div class="chips">
+ <button class="btn alt" data-go="stage">${T('Find out which stage I am in','了解我处于哪个阶段')}</button>
+ <button class="btn alt" data-go="symptoms">${T('Rate my symptoms','评估我的症状')}</button>
+ <button class="btn alt" data-go="treat">${T('Compare treatment choices','比较治疗选择')}</button>
+ <button class="btn alt" data-go="visit">${T('Prepare for my doctor visit','准备就诊')}</button></div>`)
+ +card(T('Common changes','常见变化'),`<div class="grid">${[
+ ['Hot flushes and night sweats','潮热和盗汗','Sudden heat, sweating and flushing, often at night. Triggers include hot weather, spicy food, alcohol and caffeine.','突然发热、出汗、面红，夜间常见。炎热天气、辛辣食物、酒精和咖啡因可诱发。'],
+ ['Sleep, mood and memory','睡眠、情绪与记忆','Poor sleep, low mood, irritability, anxiety and "brain fog" are common and often improve with treatment.','睡眠差、情绪低落、易怒、焦虑和"脑雾"很常见，治疗后常可改善。'],
+ ['Muscle and joint aches','肌肉和关节酸痛','Aches and stiffness are among the most frequently reported symptoms in studies of Asian women.','在亚洲女性的研究中，酸痛和僵硬是最常报告的症状之一。'],
+ ['Vaginal, bladder and sexual changes','阴道、膀胱和性方面的变化','Dryness, pain with sex, urgency and repeated urine infections (genitourinary syndrome of menopause).','阴道干涩、性交疼痛、尿急及反复尿路感染（更年期泌尿生殖综合征）。'],
+ ['Period changes','月经变化','Cycles become shorter, longer or irregular, and bleeding heavier or lighter, before stopping.','停经前月经周期可能变短、变长或不规则，经量增多或减少。'],
+ ['Other causes','其他原因','Thyroid problems, anaemia, diabetes, depression and some medicines can cause similar symptoms. New symptoms deserve assessment.','甲状腺疾病、贫血、糖尿病、抑郁及部分药物也可引起类似症状。新症状应接受评估。']]
+ .map(x=>`<div class="msg"><b>${T(x[0],x[1])}</b>${T(x[2],x[3])}</div>`).join('')}</div>`);
+
+/* ---------- 2. Stage finder ---------- */
+VIEWS.stage=()=>{const s=store.get('stage',{});return card(T('Which stage am I in?','我处于哪个阶段？'),
+ `<p class="muted">${T('Answer three questions. This explains the usual pattern; only a clinician can confirm it.','回答三个问题。结果说明常见情况，确认须由医生判断。')}</p>
+ <label for="sAge">${T('Your age','您的年龄')}</label><select id="sAge">${[['','Choose','请选择'],['u40','Under 40','40岁以下'],['40','40–44','40–44岁'],['45','45–49','45–49岁'],['50','50–54','50–54岁'],['55','55 or over','55岁或以上']].map(o=>`<option value="${o[0]}" ${s.age===o[0]?'selected':''}>${T(o[1],o[2])}</option>`).join('')}</select>
+ <label for="sPer">${T('Your periods','您的月经')}</label><select id="sPer">${[['','Choose','请选择'],['reg','Regular, no change','规律，没有变化'],['chg','Changed: cycles 7+ days different, or heavier/lighter','有变化：周期相差7天以上，或经量改变'],['gap','No period for 2 to 11 months','停经2至11个月'],['none','No period for 12 months or more','停经12个月或以上'],['na','Can’t tell: hysterectomy, hormonal IUS, implant, injection or pill','无法判断：子宫切除、激素宫内节育器、皮下埋植、注射或口服避孕药']].map(o=>`<option value="${o[0]}" ${s.per===o[0]?'selected':''}>${T(o[1],o[2])}</option>`).join('')}</select>
+ <label for="sSym">${T('Do you have menopause-type symptoms (hot flushes, night sweats, poor sleep, mood change)?','您是否有更年期相关症状（潮热、盗汗、睡眠差、情绪变化）？')}</label><select id="sSym">${[['','Choose','请选择'],['y','Yes','有'],['n','No','没有']].map(o=>`<option value="${o[0]}" ${s.sym===o[0]?'selected':''}>${T(o[1],o[2])}</option>`).join('')}</select>
+ <button class="btn" id="sGo">${T('Show my result','显示结果')}</button><div id="sOut"></div>`)};
+function stageResult(s){
+ if(!s.age||!s.per||!s.sym)return '';
+ const out=[];let head,cls='ok';
+ if(s.per==='na'){head=T('Your bleeding pattern can’t show your stage','月经模式无法反映您所处的阶段');cls='note';out.push(T('With a hysterectomy or hormonal contraception, symptoms and age guide the assessment. Discuss with your clinician; blood tests are sometimes helpful, though not reliable while on some contraceptives.','子宫切除或使用激素避孕时，应依据症状和年龄评估。请与医生讨论；验血有时有帮助，但在使用某些避孕方法时并不可靠。'))}
+ else if(s.per==='reg'&&s.sym==='n'){head=T('Probably not yet in the menopause transition','可能尚未进入更年期过渡期');out.push(T('A good time to prepare: know your blood pressure, weight, cholesterol and blood sugar, and build strength and activity habits.','这是做准备的好时机：了解自己的血压、体重、胆固醇和血糖，养成运动和力量训练的习惯。'))}
+ else if(s.per==='none'){head=T('This fits postmenopause','这符合绝经后期');out.push(T('Menopause is confirmed when there has been no period for 12 months and no other cause. From now on, any vaginal bleeding should be checked by a doctor.','连续12个月无月经且无其他原因即可确认绝经。从现在起，任何阴道出血都应由医生检查。'))}
+ else {head=T('This fits perimenopause (the menopause transition)','这符合围绝经期（更年期过渡期）');out.push(T(s.per==='gap'?'Gaps of 2 months or more usually mean the later part of the transition.':'Changes in cycle length or flow are often the first sign.',s.per==='gap'?'停经2个月以上通常表示已进入过渡期后段。':'周期或经量的改变往往是最早的迹象。'))}
+ if(s.age==='u40'&&s.per!=='reg'){cls='warn';out.unshift(T('<b>Please see a doctor.</b> Periods changing or stopping before 40 may mean premature ovarian insufficiency. Blood tests are needed, and hormone treatment is usually recommended until about age 51 unless there is a reason not to.','<b>请就医。</b>40岁前月经改变或停止，可能是卵巢早衰，需要验血；如无禁忌，通常建议激素治疗至约51岁。'))}
+ else if(s.age==='40'&&s.per!=='reg'){cls='note';out.unshift(T('<b>Early menopause is possible between 40 and 45.</b> Your doctor may arrange tests to confirm it and discuss hormone treatment.','<b>40至45岁可能出现提早绝经。</b>医生可能安排检查确认，并讨论激素治疗。'))}
+ else if((s.age==='45'||s.age==='50'||s.age==='55')&&s.sym==='y'&&s.per!=='na')out.push(T('At your age with typical symptoms, blood hormone tests are usually not needed to diagnose this.','以您的年龄和典型症状，通常无需抽血检查激素即可诊断。'));
+ if(s.per!=='none'&&s.per!=='na'){out.push(T('<b>Contraception:</b> keep using it until 2 years after your last period if you are under 50, or 1 year if you are 50 or over. Most women can stop at 55.','<b>避孕：</b>50岁前须持续避孕至末次月经后2年；50岁或以上至末次月经后1年。大多数女性55岁可停止避孕。'))}
+ if(s.per==='none'&&(s.age==='u40'||s.age==='40'||s.age==='45'))out.push(T('If you are under 50, use contraception until 2 years after your last period.','如果您未满50岁，请避孕至末次月经后2年。'));
+ return `<div class="${cls}"><h3 style="margin-top:0">${head}</h3><ul>${out.map(x=>`<li>${x}</li>`).join('')}</ul><p class="small muted" style="margin:0">${T('Saved for your doctor-visit summary.','已保存到就诊摘要。')}</p></div>`;
+}
+AFTER.stage=()=>{const show=()=>{$('sOut').innerHTML=stageResult(store.get('stage',{}))};show();
+ $('sGo').onclick=()=>{const s={age:$('sAge').value,per:$('sPer').value,sym:$('sSym').value};store.set('stage',s);$('sOut').innerHTML=stageResult(s)||`<p class="note">${T('Please answer all three questions.','请回答全部三个问题。')}</p>`}};
+
+/* ---------- 3. Symptom snapshot ---------- */
+const LV=[['None','无'],['Mild','轻度'],['Moderate','中度'],['Severe','重度'],['Very severe','极重']];
+const SYM=[
+ ['hot','v','Hot flushes, sweating','潮热、出汗'],['heart','v','Heart racing or discomfort','心悸或心脏不适'],['sleep','v','Sleep problems','睡眠问题'],['joint','v','Joint and muscle aches','关节和肌肉酸痛'],
+ ['mood','m','Low mood','情绪低落'],['irrit','m','Irritability','易怒'],['anx','m','Anxiety, feeling tense','焦虑、紧张'],['fog','m','Exhaustion, poor memory or concentration','疲惫、记忆力或注意力下降'],
+ ['sex','g','Sexual problems (desire, comfort)','性方面问题（性欲、舒适度）'],['bladder','g','Bladder problems (urgency, leaks, infections)','膀胱问题（尿急、漏尿、感染）'],['dry','g','Vaginal dryness or burning','阴道干涩或灼热']];
+const DOM={v:['Body and sleep','身体与睡眠','Hot flushes respond best to hormone therapy; non-hormonal medicines and CBT also reduce how much they bother you. Light layers, a fan, and less alcohol, caffeine and spicy food can help. Keep a regular sleep routine.','激素治疗对潮热效果最好；非激素药物及认知行为治疗也能减轻困扰。穿轻薄多层衣物、使用风扇、减少酒精、咖啡因和辛辣食物也有帮助。保持规律作息。'],
+ m:['Mood and mind','情绪与思维','Menopause-specific CBT helps low mood, anxiety and sleep. Hormone therapy can help mood symptoms linked to menopause. If low mood is severe or lasting, or you have thoughts of harming yourself, seek help now.','针对更年期的认知行为治疗可改善情绪低落、焦虑和睡眠。激素治疗可缓解与更年期相关的情绪症状。如情绪低落严重或持久，或有伤害自己的念头，请立即求助。'],
+ g:['Vaginal, bladder and sexual','阴道、膀胱与性','Vaginal moisturisers and lubricants are a first step. Low-dose vaginal oestrogen is effective and safe for long-term use for most women. Pelvic floor exercises help leaks.','阴道保湿剂和润滑剂是第一步。低剂量阴道雌激素对大多数女性有效，可长期安全使用。盆底肌锻炼有助改善漏尿。']};
+let snap={};
+VIEWS.symptoms=()=>{snap=Object.assign({},(store.get('snaps',[]).slice(-1)[0]||{}).r||{});return card(T('Symptom snapshot','症状速评'),
+ `<p class="muted">${T('How much has each symptom bothered you in the past 2 weeks? The domains are similar to those in validated scales such as the Menopause Rating Scale, but this snapshot is a conversation aid, not a diagnostic score.','过去两周，每项症状对您的困扰程度如何？这些类别与"更年期评定量表"等经验证量表相似，但本速评仅用于辅助沟通，并非诊断评分。')}</p>
+ <div id="rates">${SYM.map(s=>`<div class="rate"><span>${T(s[2],s[3])}</span><div class="seg" role="group" aria-label="${esc(T(s[2],s[3]))}">${LV.map((l,i)=>`<button type="button" data-s="${s[0]}" data-v="${i}" aria-pressed="${snap[s[0]]===i}">${T(l[0],l[1])}</button>`).join('')}</div></div>`).join('')}</div>
+ <button class="btn" id="snapSave">${T('Save snapshot','保存速评')}</button><button class="btn alt" id="snapClear">${T('Clear answers','清除答案')}</button>
+ <div id="snapOut"></div>`)+card(T('Your snapshots over time','历次速评'),`<div id="snapHist"></div>`)};
+function snapView(r){const n=Object.keys(r).length;if(!n)return '';
+ const dom={v:[0,0],m:[0,0],g:[0,0]};SYM.forEach(s=>{if(r[s[0]]!=null){dom[s[1]][0]+=r[s[0]];dom[s[1]][1]+=4}});
+ const order=Object.keys(dom).filter(k=>dom[k][1]).sort((a,b)=>dom[b][0]/dom[b][1]-dom[a][0]/dom[a][1]);
+ const top=SYM.filter(s=>r[s[0]]>=3).map(s=>T(s[2],s[3]));
+ return `<h3>${T('Your result','您的结果')} <span class="small muted">(${n}/11 ${T('answered','已作答')})</span></h3>`+order.map(k=>{const p=Math.round(100*dom[k][0]/dom[k][1]);return `<div class="domain"><b>${T(DOM[k][0],DOM[k][1])}</b> <span class="small muted">${dom[k][0]}/${dom[k][1]}</span><div class="bar" role="img" aria-label="${p}%"><i style="width:${p}%"></i></div></div>`}).join('')
+ +(top.length?`<div class="note">${T('Severe or very severe: ','重度或极重：')}<b>${top.map(esc).join(', ')}</b>. ${T('These are worth raising with your doctor.','值得与医生讨论。')}</div>`:'')
+ +(r.mood>=3?`<div class="warn">${T('Low mood is troubling you a lot. If you have thoughts of harming yourself, call 999, Talian HEAL 15555 or Befrienders 03-7627 2929 now.','您的情绪低落困扰较大。如有伤害自己的念头，请立即拨打 999、Talian HEAL 15555 或 Befrienders 03-7627 2929。')}</div>`:'')
+ +`<h3>${T('What can help','可以怎么做')}</h3>`+order.filter(k=>dom[k][0]>0).map(k=>`<div class="msg plum" style="margin:.4rem 0"><b>${T(DOM[k][0],DOM[k][1])}</b>${T(DOM[k][2],DOM[k][3])}</div>`).join('');}
+function snapHist(){const a=store.get('snaps',[]);if(!a.length)return `<p class="muted">${T('No snapshots saved yet. Save one now and repeat it in a few weeks, or after starting treatment, to see the change.','尚未保存速评。现在保存一次，几周后或开始治疗后再做，以观察变化。')}</p>`;
+ return `<table><thead><tr><th>${T('Date','日期')}</th><th>${T('Body and sleep','身体与睡眠')}</th><th>${T('Mood and mind','情绪与思维')}</th><th>${T('Vaginal, bladder, sexual','阴道、膀胱与性')}</th><th>${T('Total','总分')}</th></tr></thead><tbody>${a.slice(-8).reverse().map(x=>{const d={v:0,m:0,g:0};SYM.forEach(s=>{d[s[1]]+=x.r[s[0]]||0});return `<tr><td>${esc(x.d)}</td><td>${d.v}/16</td><td>${d.m}/16</td><td>${d.g}/12</td><td><b>${d.v+d.m+d.g}</b>/44</td></tr>`}).join('')}</tbody></table><button class="btn danger" id="snapDel">${T('Delete all snapshots','删除全部速评')}</button>`}
+AFTER.symptoms=()=>{const upd=()=>{$('snapOut').innerHTML=snapView(snap)};upd();$('snapHist').innerHTML=snapHist();
+ $('rates').onclick=e=>{const b=e.target.closest('button[data-s]');if(!b)return;snap[b.dataset.s]=+b.dataset.v;b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));upd()};
+ $('snapClear').onclick=()=>{snap={};document.querySelectorAll('#rates button').forEach(x=>x.setAttribute('aria-pressed',false));upd()};
+ $('snapSave').onclick=()=>{if(!Object.keys(snap).length)return;const a=store.get('snaps',[]);a.push({d:today(),r:Object.assign({},snap)});store.set('snaps',a.slice(-30));$('snapHist').innerHTML=snapHist();bindDel()};
+ const bindDel=()=>{const d=$('snapDel');if(d)d.onclick=()=>{if(confirm(T('Delete all saved snapshots?','确定删除全部速评？'))){store.del('snaps');$('snapHist').innerHTML=snapHist()}}};bindDel()};
+
+/* ---------- 4. Journal ---------- */
+VIEWS.journal=()=>card(T('Daily journal','每日日记'),
+ `<p class="muted">${T('A quick daily record shows patterns and triggers, and whether a treatment is working. Entries stay in this browser only; avoid shared devices.','每日简短记录能显示规律与诱因，以及治疗是否有效。记录只保存在此浏览器中，请避免在共用设备上使用。')}</p>
+ <div class="grid">
+ <div><label for="jD">${T('Date','日期')}</label><input type="date" id="jD" value="${today()}"></div>
+ <div><label for="jH">${T('Hot flushes today (number)','今天潮热次数')}</label><input type="number" id="jH" min="0" max="50" value="0"></div>
+ <div><label for="jN">${T('Night sweats last night','昨晚盗汗')}</label><select id="jN"><option value="0">${T('No','没有')}</option><option value="1">${T('Yes','有')}</option></select></div>
+ <div><label for="jS">${T('Sleep quality (0 poor – 10 good)','睡眠质量（0差 – 10好）')}</label><input type="number" id="jS" min="0" max="10" value="5"></div>
+ <div><label for="jM">${T('Mood (0 low – 10 good)','情绪（0低落 – 10良好）')}</label><input type="number" id="jM" min="0" max="10" value="5"></div>
+ <div><label for="jI">${T('Effect on daily life (0 none – 10 severe)','对日常生活的影响（0无 – 10严重）')}</label><input type="number" id="jI" min="0" max="10" value="3"></div></div>
+ <label for="jT">${T('Possible triggers or notes (optional)','可能诱因或备注（可选）')}</label><input type="text" id="jT" style="width:100%;padding:.55rem;border:1px solid #b9c9c6;border-radius:9px;font:inherit" maxlength="140" placeholder="${T('e.g. spicy lunch, hot weather, started new medicine','例如：午餐辛辣、天气炎热、开始新药')}">
+ <button class="btn" id="jSave">${T('Save entry','保存记录')}</button>`)
+ +card(T('Your trends','您的趋势'),`<div id="jChart"></div><div id="jStats"></div>`)
+ +card(T('Recent entries','最近记录'),`<div id="jList"></div><div class="noprint"><button class="btn alt" id="jCsv">${T('Show as table text (CSV) to copy','显示表格文本（CSV）以便复制')}</button><button class="btn danger" id="jDel">${T('Delete all entries','删除全部记录')}</button></div><textarea id="jOut" class="noprint" style="display:none" readonly aria-label="CSV"></textarea>`);
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,isNaN(v)?a:v));
+function jChart(a){if(a.length<2)return `<p class="muted">${T('Save at least two entries to see a trend chart.','至少保存两条记录才能显示趋势图。')}</p>`;
+ const d=a.slice(-30),W=640,H=220,P=34,n=d.length,x=i=>P+(W-2*P)*i/(n-1);
+ const mh=Math.max(10,...d.map(e=>e.h));
+ const line=(f,max,col)=>`<polyline fill="none" stroke="${col}" stroke-width="2.5" points="${d.map((e,i)=>`${x(i).toFixed(1)},${(H-P-(H-2*P)*f(e)/max).toFixed(1)}`).join(' ')}"/>`;
+ let g='';for(let k=0;k<=5;k++){const y=H-P-(H-2*P)*k/5;g+=`<line x1="${P}" x2="${W-P}" y1="${y}" y2="${y}" stroke="#e6ecea"/><text x="${P-6}" y="${y+4}" font-size="10" text-anchor="end" fill="#6a7a7f">${2*k}</text><text x="${W-P+6}" y="${y+4}" font-size="10" fill="#8a6f9a">${Math.round(mh*k/5)}</text>`}
+ return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${T('Trend chart of hot flushes, sleep and daily-life impact','潮热、睡眠和生活影响趋势图')}">${g}${line(e=>e.h,mh,'#8a6f9a')}${line(e=>e.s,10,'#2f7a6f')}${line(e=>e.i,10,'#c0603a')}<text x="${P}" y="${H-10}" font-size="10" fill="#6a7a7f">${esc(d[0].d)}</text><text x="${W-P}" y="${H-10}" font-size="10" text-anchor="end" fill="#6a7a7f">${esc(d[n-1].d)}</text></svg>
+ <div class="legend"><span style="--c:#8a6f9a">${T('Hot flushes (right axis)','潮热次数（右轴）')}</span><span style="--c:#2f7a6f">${T('Sleep quality','睡眠质量')}</span><span style="--c:#c0603a">${T('Effect on daily life','生活影响')}</span></div>`}
+function jStats(a){if(!a.length)return '';const l=a.slice(-14),avg=f=>(l.reduce((s,e)=>s+f(e),0)/l.length).toFixed(1);
+ return `<p>${T('Last','最近')} ${l.length} ${T('entries: average','条记录：平均每日潮热')} <b>${avg(e=>e.h)}</b> ${T('hot flushes a day, sleep','次，睡眠')} <b>${avg(e=>e.s)}</b>/10, ${T('daily-life effect','生活影响')} <b>${avg(e=>e.i)}</b>/10, ${T('night sweats on','盗汗')} <b>${l.filter(e=>e.n).length}</b> ${T('nights.','晚。')}</p>`}
+AFTER.journal=()=>{const draw=()=>{const a=store.get('journal',[]).sort((p,q)=>p.d<q.d?-1:1);$('jChart').innerHTML=jChart(a);$('jStats').innerHTML=jStats(a);
+  $('jList').innerHTML=a.length?a.slice(-10).reverse().map(e=>`<div class="entry"><span><b>${esc(e.d)}</b> ${esc(e.t||'')}</span><span>${T('Flushes','潮热')} ${e.h} · ${T('Sleep','睡眠')} ${e.s} · ${T('Mood','情绪')} ${e.m} · ${T('Effect','影响')} ${e.i}${e.n?' · '+T('night sweats','盗汗'):''}</span></div>`).join(''):`<p class="muted">${T('No entries yet. Your first entry takes about 20 seconds.','暂无记录。第一条记录大约只需20秒。')}</p>`};draw();
+ $('jSave').onclick=()=>{const e={d:$('jD').value||today(),h:clamp(+$('jH').value,0,50),n:+$('jN').value,s:clamp(+$('jS').value,0,10),m:clamp(+$('jM').value,0,10),i:clamp(+$('jI').value,0,10),t:$('jT').value.slice(0,140)};
+  const a=store.get('journal',[]).filter(x=>x.d!==e.d);a.push(e);store.set('journal',a.slice(-180));$('jT').value='';draw()};
+ $('jCsv').onclick=()=>{const a=store.get('journal',[]);const o=$('jOut');o.style.display='block';o.value='date,hot_flushes,night_sweats,sleep,mood,daily_life_effect,notes\n'+a.map(e=>[e.d,e.h,e.n,e.s,e.m,e.i,'"'+String(e.t||'').replace(/"/g,'""')+'"'].join(',')).join('\n');o.select()};
+ $('jDel').onclick=()=>{if(confirm(T('Delete all journal entries?','确定删除全部日记？'))){store.del('journal');draw()}}};
+
+/* ---------- 5. Treatment ---------- */
+const FLAGS=[
+ ['uterus','I still have my womb (uterus)','我仍保留子宫','If you use systemic oestrogen (tablet, patch, gel or spray), you also need a progestogen or a hormonal IUS to protect the womb lining. Oestrogen alone raises the risk of womb cancer.','如使用全身性雌激素（口服片、贴片、凝胶或喷雾），须同时使用孕激素或激素宫内节育器保护子宫内膜。单用雌激素会增加子宫内膜癌风险。'],
+ ['young','I am under 60, or my periods stopped less than 10 years ago','我未满60岁，或停经不足10年','For healthy women in this group, the benefits of hormone therapy for troublesome symptoms usually outweigh the risks.','对这一群体的健康女性而言，激素治疗缓解困扰症状的获益通常大于风险。'],
+ ['old','I am 60 or over, or my periods stopped more than 10 years ago','我已满60岁，或停经超过10年','Starting systemic hormone therapy now needs a more careful look at heart, stroke and clot risk. Vaginal treatment remains suitable for most.','此时开始全身性激素治疗，需要更仔细评估心脏、中风和血栓风险。阴道局部治疗对大多数人仍然适合。'],
+ ['poi','My periods stopped before age 40','我40岁前已停经','Hormone treatment (or a combined pill) is usually recommended until about age 51 to protect bones and heart, unless there is a reason not to.','如无禁忌，通常建议使用激素治疗（或复方避孕药）至约51岁，以保护骨骼和心脏。'],
+ ['clot','I have had a blood clot (DVT or lung clot), or a close relative had one young','我曾有血栓（深静脉血栓或肺栓塞），或近亲年轻时患过','Oestrogen through the skin (patch or gel) does not appear to raise clot risk at standard doses, unlike tablets. Specialist advice may be needed.','与口服片不同，标准剂量经皮雌激素（贴片或凝胶）似乎不增加血栓风险。可能需要专科意见。'],
+ ['migraine','I have migraine with aura','我有先兆偏头痛','Oestrogen through the skin is usually preferred.','通常优先选择经皮雌激素。'],
+ ['bmi','My BMI is 30 or more, or I smoke','我的BMI达30或以上，或我吸烟','These raise clot and heart risk: patches or gel are often preferred. Ask for help to stop smoking; it is the single best step for your heart.','这些会增加血栓和心脏风险，常优先选择贴片或凝胶。请寻求戒烟帮助，这是保护心脏最重要的一步。'],
+ ['breast','I have had breast cancer','我曾患乳腺癌','Systemic hormone therapy is generally not advised. Non-hormonal options and CBT are first choices. Vaginal treatment should be discussed with your cancer team.','一般不建议全身性激素治疗，首选非激素疗法和认知行为治疗。阴道局部治疗应与肿瘤治疗团队讨论。'],
+ ['tamox','I take tamoxifen','我正在服用他莫昔芬','Avoid paroxetine and fluoxetine for hot flushes: they can weaken tamoxifen. Venlafaxine or gabapentin may be considered.','治疗潮热时应避免帕罗西汀和氟西汀，它们可能削弱他莫昔芬的作用。可考虑文拉法辛或加巴喷丁。'],
+ ['famhx','My mother or sister had breast or ovarian cancer','我母亲或姐妹曾患乳腺癌或卵巢癌','Ask about a family-history risk assessment. Hormone therapy may still be possible after discussion.','请咨询家族史风险评估。经讨论后仍可能使用激素治疗。'],
+ ['cvd','I have had a heart attack or stroke, or have high blood pressure that is not controlled','我曾有心肌梗死或中风，或血压未受控制','Systemic hormone therapy needs specialist review; blood pressure should be controlled first.','全身性激素治疗须经专科评估，应先控制血压。'],
+ ['liver','I have active liver disease','我有活动性肝病','Needs individual assessment; transdermal routes may be considered with specialist advice. Some non-hormonal medicines also need liver monitoring.','需个别评估，可在专科建议下考虑经皮途径。部分非激素药物也需监测肝功能。'],
+ ['bleed','I have unexplained vaginal bleeding','我有原因不明的阴道出血','This must be investigated before any hormone treatment is started.','开始任何激素治疗前，必须先查明原因。'],
+ ['contra','I may still need contraception','我可能仍需避孕','Hormone therapy is not contraception. A 52 mg levonorgestrel IUS can provide contraception and protect the womb lining at the same time.','激素治疗不能避孕。52毫克左炔诺孕酮宫内节育器可同时避孕并保护子宫内膜。']];
+VIEWS.treat=()=>{const f=store.get('flags',{});return card(T('Your choices at a glance','治疗选择一览'),
+ `<div class="grid">${[
+ ['Lifestyle and self-help','生活方式与自我管理','Layered clothing, a fan, cooler bedroom, regular exercise, weight loss if overweight, less alcohol and caffeine.','穿多层衣物、使用风扇、卧室保持凉爽、规律运动、超重者减重、减少酒精和咖啡因。'],
+ ['Menopause-specific CBT','针对更年期的认知行为治疗','A structured talking therapy that reduces how much hot flushes, poor sleep and low mood bother you.','一种结构化谈话疗法，可减轻潮热、睡眠差和情绪低落带来的困扰。'],
+ ['Hormone therapy (HRT/MHT)','激素治疗','The most effective treatment for hot flushes and night sweats. Also prevents bone loss. Choice of type, dose and route is personal.','缓解潮热和盗汗最有效的方法，还能预防骨质流失。类型、剂量和途径因人而异。'],
+ ['Vaginal treatments','阴道局部治疗','Moisturisers, lubricants and low-dose vaginal oestrogen for dryness, pain with sex and some bladder symptoms.','保湿剂、润滑剂和低剂量阴道雌激素，用于干涩、性交疼痛及部分膀胱症状。'],
+ ['Non-hormonal medicines','非激素药物','For women who cannot or prefer not to use hormones: fezolinetant or elinzanetant where registered, some antidepressants, gabapentin.','适用于不能或不愿使用激素者：已注册地区的非唑奈坦或依林奈坦、部分抗抑郁药、加巴喷丁。'],
+ ['Supplements and herbs','保健品与草药','Soy isoflavones, black cohosh and others show weak or inconsistent benefit. Some interact with medicines or affect the liver. Tell your doctor what you take.','大豆异黄酮、黑升麻等证据薄弱或不一致，部分与药物相互作用或影响肝脏。请告知医生您所服用的产品。']]
+ .map(x=>`<div class="msg"><b>${T(x[0],x[1])}</b>${T(x[2],x[3])}</div>`).join('')}</div>
+ <div class="warn">${T('Do not start systemic hormone therapy only to prevent heart disease, dementia or ageing. Avoid custom-compounded "bioidentical" hormones: they are not regulated and their dose and purity are uncertain. Regulated body-identical estradiol and micronised progesterone are available.','不要仅为预防心脏病、失智症或衰老而开始全身性激素治疗。避免定制配制的"生物同质"激素：这类产品不受监管，剂量和纯度不确定。市面上已有受监管的体同性雌二醇和微粒化黄体酮。')}</div>`)
+ +card(T('Points to raise with my doctor','需要与医生讨论的要点'),`<p class="muted">${T('Tick what applies. The list shows what your doctor will want to consider. It does not decide whether a treatment is right for you.','勾选适用项。列表显示医生需要考虑的事项，并不决定某种治疗是否适合您。')}</p>
+ <div id="flags">${FLAGS.map(x=>`<label class="chk"><input type="checkbox" value="${x[0]}" ${f[x[0]]?'checked':''}><span>${T(x[1],x[2])}</span></label>`).join('')}</div><div id="flagOut"></div>`)
+ +medGuide();};
+function flagOut(){const f=store.get('flags',{});const on=FLAGS.filter(x=>f[x[0]]);if(!on.length)return '';
+ return `<h3>${T('What this means to discuss','这意味着需要讨论')}</h3><ul>${on.map(x=>`<li><b>${T(x[1],x[2])}:</b> ${T(x[3],x[4])}</li>`).join('')}</ul><p class="small muted">${T('Saved for your doctor-visit summary.','已保存到就诊摘要。')}</p>`}
+AFTER.treat=()=>{$('flagOut').innerHTML=flagOut();$('flags').onchange=()=>{const f={};document.querySelectorAll('#flags input:checked').forEach(i=>f[i.value]=1);store.set('flags',f);$('flagOut').innerHTML=flagOut()}};
+function medGuide(){const MIMS='https://www.mims.com/malaysia/disease/menopause-hormone-therapy/disease-summary';
+ const M=[
+ ['▤ PATCH','◯ GEL','Transdermal estradiol','经皮雌二醇','HRT · oestrogen','激素治疗 · 雌激素','For hot flushes and night sweats. Example patch: 25–50 micrograms/24 h, changed once or twice weekly depending on product. Gel and spray doses vary by product.','用于潮热和盗汗。贴片示例：每日释放25–50微克，按产品每周更换1–2次。凝胶和喷雾剂量因产品而异。','Breast tenderness, headache, skin irritation, irregular bleeding. Standard doses do not appear to raise clot risk.','乳房胀痛、头痛、皮肤刺激、不规则出血。标准剂量似乎不增加血栓风险。'],
+ ['E2','tablet','Oral estradiol','口服雌二醇','HRT · oestrogen','激素治疗 · 雌激素','Example: 1 mg daily to start (0.5 mg in some products); adjusted individually.','示例：起始每日1毫克（部分产品0.5毫克），按个人情况调整。','Nausea, breast tenderness, headache, bleeding. Tablets raise clot and stroke risk slightly more than skin routes.','恶心、乳房胀痛、头痛、出血。口服片的血栓和中风风险略高于经皮途径。'],
+ ['P4','capsule','Micronised progesterone','微粒化黄体酮','Womb protection','保护子宫内膜','Added to systemic oestrogen when the womb is present: 200 mg at night for 12–14 days of each 28-day cycle (sequential), or 100 mg every night (continuous).','保留子宫者使用全身性雌激素时加用：每28天周期中12–14晚每晚200毫克（序贯），或每晚100毫克（连续）。','Sleepiness, dizziness, bloating, bleeding changes. Never take systemic oestrogen alone with a womb unless a specialist manages it.','嗜睡、头晕、腹胀、出血变化。保留子宫者切勿单用全身性雌激素，除非由专科医生管理。'],
+ ['IUS','52 mg','Levonorgestrel IUS','左炔诺孕酮宫内节育器','Womb protection · contraception','保护子宫内膜 · 避孕','A 52 mg hormonal coil protects the womb lining alongside oestrogen and also provides contraception. Usually replaced after 5 years when used for womb protection.','52毫克激素宫内节育器可配合雌激素保护子宫内膜，同时提供避孕。用于保护子宫内膜时通常5年更换。','Irregular spotting in the first months; insertion discomfort.','最初几个月可能有不规则点滴出血；放置时有不适。'],
+ ['T','2.5 mg','Tibolone','替勃龙','Synthetic steroid','合成类固醇','Used in Asia for hot flushes and bone protection: 2.5 mg daily, for women at least 12 months after their last period.','在亚洲用于缓解潮热和保护骨骼：每日2.5毫克，适用于末次月经至少12个月后的女性。','Not suitable after breast cancer. Small increase in stroke risk, mainly in women over 60.','乳腺癌患者不宜使用。中风风险轻度增加，主要见于60岁以上女性。'],
+ ['▥','◌','Low-dose vaginal oestrogen','低剂量阴道雌激素','Vaginal and bladder symptoms','阴道及膀胱症状','For dryness, pain with sex and some bladder symptoms. Example 10-microgram tablet: daily for 2 weeks, then twice weekly. Creams, pessaries and rings differ.','用于干涩、性交疼痛及部分膀胱症状。10微克阴道片示例：每日一次连用两周，之后每周两次。乳膏、栓剂和阴道环用法不同。','Local irritation or discharge. No extra progestogen is needed at licensed low doses; can be used long term. Unexplained bleeding still needs assessment.','局部刺激或分泌物。按批准的低剂量使用无需加用孕激素，可长期使用。原因不明出血仍须检查。'],
+ ['NK3','tablet','Fezolinetant (and elinzanetant)','非唑奈坦（及依林奈坦）','Non-hormonal · hot flushes','非激素 · 潮热','For moderate to severe hot flushes where registered. Fezolinetant US-labelled dose: 45 mg once daily. Check local registration.','用于已注册地区的中重度潮热。非唑奈坦美国说明书剂量：每日一次45毫克。请核实本地注册情况。','Rare serious liver injury with fezolinetant: liver tests before starting and during the first months. Stop and seek advice for yellow skin or eyes, dark urine, itching or stomach pain.','非唑奈坦可能导致罕见严重肝损伤：开始前及最初几个月须检查肝功能。如出现皮肤或眼睛发黄、尿色深、瘙痒或腹痛，应停药并求医。'],
+ ['Rx','non-hormonal','Venlafaxine, SSRIs, gabapentin','文拉法辛、SSRIs、加巴喷丁','Non-hormonal options','非激素选择','Used when hormones are unsuitable or unwanted. Menopause Society examples: venlafaxine 37.5–150 mg/day; gabapentin 900–2400 mg/day in divided doses. Some uses are off-label.','适用于不适合或不愿使用激素者。北美更年期学会示例：文拉法辛每日37.5–150毫克；加巴喷丁每日900–2400毫克分次服用。部分用途属超说明书使用。','Venlafaxine: nausea, blood pressure rise, withdrawal symptoms if stopped suddenly. Gabapentin: drowsiness, dizziness, falls. Avoid paroxetine and fluoxetine with tamoxifen.','文拉法辛：恶心、血压升高、骤停时出现停药反应。加巴喷丁：嗜睡、头晕、跌倒。服用他莫昔芬者应避免帕罗西汀和氟西汀。']];
+ return card(T('Medicine guide','药物指南'),`<p class="muted">${T('Typical adult examples to help you follow your doctor’s explanation. They are not instructions to self-medicate. Drawings show dosage forms, not real products.','以下为成人常用示例，帮助您理解医生的说明，并非自行用药指引。图示仅代表剂型，不是真实药品。')}</p>
+ <div class="grid">${M.map(m=>`<article class="med"><div class="form" aria-hidden="true"><span class="shape ${/E2|P4|NK3|Rx|T/.test(m[0])&&m[0].length<4?'pill':''}">${m[0]}</span><span>${m[1]}</span></div><h3>${T(m[2],m[3])}</h3><span class="chip">${T(m[4],m[5])}</span><p>${T(m[6],m[7])}</p><p class="small"><b>${T('Watch for:','注意：')}</b> ${T(m[8],m[9])}</p></article>`).join('')}</div>
+ <h3>${T('Common questions','常见问题')}</h3><div class="scroll"><table><thead><tr><th>${T('Question','问题')}</th><th>${T('What the evidence says','证据显示')}</th></tr></thead><tbody>${[
+ ['Does HRT cause breast cancer?','激素治疗会导致乳腺癌吗？','Combined oestrogen-plus-progestogen therapy carries a small increase in risk that grows with longer use and falls after stopping. Oestrogen alone (after hysterectomy) causes little or no change. Ask for the absolute numbers for your age.','雌孕激素联合治疗会轻度增加风险，使用越久风险越高，停药后下降。单用雌激素（子宫切除后）几乎不改变风险。请向医生询问适用于您年龄的绝对风险数字。'],
+ ['How long can I take HRT?','激素治疗可以用多久？','There is no fixed stop date. Review at 3 months, then at least yearly, weighing your symptoms, benefits and risks.','没有固定的停药日期。3个月时复查，之后至少每年复查，权衡症状、获益与风险。'],
+ ['Patch, gel or tablet?','贴片、凝胶还是口服片？','Skin routes are preferred if you have a higher risk of clots, migraine with aura or a BMI of 30 or more. Tablets suit others well.','如血栓风险较高、有先兆偏头痛或BMI达30以上，优先选择经皮途径；其他人使用口服片也合适。'],
+ ['Is bleeding on HRT normal?','使用激素治疗时出血正常吗？','Irregular bleeding is common in the first 3–6 months. Bleeding after that, or new bleeding once it had settled, should be checked.','最初3–6个月出现不规则出血很常见。之后仍出血，或已稳定后又出现新出血，应接受检查。'],
+ ['Does HRT prevent dementia or heart disease?','激素治疗能预防失智症或心脏病吗？','It is not recommended for this purpose. It does prevent bone loss and fractures while it is taken.','不建议以此为目的使用。但使用期间确能预防骨质流失和骨折。']]
+ .map(r=>`<tr><td>${T(r[0],r[1])}</td><td>${T(r[2],r[3])}</td></tr>`).join('')}</tbody></table></div>
+ <p class="small"><a href="${MIMS}" target="_blank" rel="noopener">${T('Check MIMS Malaysia for locally available products ↗','查看 MIMS 马来西亚了解本地可用药品 ↗')}</a> · ${T('Malaysia NPRA registration of individual products is still to be verified.','个别药品在马来西亚国家药品监管局的注册情况尚待核实。')}</p>`);}
+
+/* ---------- 6. Long-term health ---------- */
+const ACTIONS=[['walk','Walk briskly 30 minutes on 5 days a week','每周5天快走30分钟'],['strength','Do strength exercises twice a week','每周做两次力量训练'],['calcium','Add a calcium-rich food daily (tofu, ikan bilis, milk, dark leafy greens)','每天加入一种富含钙的食物（豆腐、江鱼仔、牛奶、深绿叶菜）'],['bp','Check my blood pressure, cholesterol and blood sugar this year','今年检查血压、胆固醇和血糖'],['smoke','Get help to stop smoking','寻求戒烟帮助'],['pelvic','Do pelvic floor exercises daily','每天做盆底肌锻炼'],['sleep','Keep a regular sleep time and a cool bedroom','保持规律作息和凉爽卧室'],['screen','Book my cervical and breast screening','预约宫颈和乳房筛查'],['friends','Plan time with friends or a community activity each week','每周安排与朋友相聚或参加社区活动']];
+VIEWS.health=()=>{const a=store.get('action','');return card(T('Protect your future health','守护未来的健康'),`<div class="grid">${[
+ ['❤️','Heart and metabolism','心脏与代谢','Heart disease risk rises after menopause. Know your blood pressure, cholesterol, blood sugar (HbA1c) and waist size. Diabetes is common in Malaysia; screening finds it early.','绝经后心脏病风险上升。了解您的血压、胆固醇、血糖（糖化血红蛋白）和腰围。糖尿病在马来西亚很常见，筛查可及早发现。'],
+ ['🦴','Bones','骨骼','Bone loss speeds up for several years after menopause. Ask about your fracture risk (for example with FRAX), especially after a fracture, early menopause, steroid use or low body weight.','绝经后数年骨质流失加速。请询问您的骨折风险（例如用FRAX评估），尤其是曾骨折、提早绝经、使用类固醇或体重偏低者。'],
+ ['💪','Muscle and balance','肌肉与平衡','Strength and balance training keeps you independent and prevents falls.','力量和平衡训练有助保持独立生活能力并预防跌倒。'],
+ ['🩺','Screening','筛查','Keep up cervical screening (Pap smear or HPV test) and breast checks or mammograms as advised by your clinic.','按诊所建议定期进行宫颈筛查（子宫颈抹片或HPV检测）及乳房检查或乳房X光检查。'],
+ ['🚻','Pelvic floor','盆底健康','Daily pelvic floor exercises reduce leaks. Treat vaginal dryness early to prevent discomfort and infections.','每天做盆底肌锻炼可减少漏尿。及早处理阴道干涩，可预防不适和感染。'],
+ ['🧠','Mind and connection','心理与人际','Sleep, purpose and social connection matter as much as medicines. Seek help early for persistent low mood.','睡眠、生活目标和人际联系与药物同样重要。持续情绪低落应及早求助。']]
+ .map(x=>`<div class="msg"><b>${x[0]} ${T(x[1],x[2])}</b>${T(x[3],x[4])}</div>`).join('')}</div>`)
+ +card(T('Your visual healthy-living guide','健康生活图解指南'),`<div class="lifegrid">${[
+ ['Move every week','每周规律运动','Aim for at least 150 minutes of moderate activity weekly, plus strength training twice a week.','每周至少150分钟中等强度运动，并每周进行两次力量训练。','M10 58 Q35 10 58 38 T104 50 M55 37 L67 20 80 31 68 45 91 61'],
+ ['Eat for heart and bone','保护心脏与骨骼的饮食','Vegetables, legumes, whole grains, fish, and calcium-rich foods such as tofu, ikan bilis and milk. Ask about vitamin D if you get little sun.','多吃蔬菜、豆类、全谷物、鱼类，以及豆腐、江鱼仔、牛奶等富含钙的食物。少晒太阳者请咨询维生素D。','M18 65 Q60 88 103 65 M25 45 Q60 66 95 45 M60 14 L60 49'],
+ ['Protect sleep','改善睡眠','Regular sleep times, a cool room, less caffeine and alcohol in the evening. Seek help if insomnia persists.','规律作息、卧室凉爽、晚间减少咖啡因和酒精。失眠持续时请求助。','M64 14 A33 33 0 1 0 94 67 A27 27 0 0 1 64 14'],
+ ['Strength and balance','肌力与平衡','Resistance, balance and weight-bearing activity preserve function and reduce falls.','阻力、平衡及负重运动有助维持功能并减少跌倒。','M18 60 L40 38 60 58 86 25 105 44']]
+ .map(x=>`<article class="life"><svg viewBox="0 0 120 80" aria-hidden="true"><rect x="2" y="2" width="116" height="76" rx="14" fill="#e6f1ed"/><path d="${x[4]}" fill="none" stroke="#2f6b63" stroke-width="5" stroke-linecap="round"/></svg><h3>${T(x[0],x[1])}</h3><p>${T(x[2],x[3])}</p></article>`).join('')}</div>`)
+ +card(T('Choose one action for the next month','为下个月选择一项行动'),`<p class="muted">${T('Small, steady changes matter more than perfect routines.','持之以恒的小改变比完美的计划更重要。')}</p><div id="acts">${ACTIONS.map(x=>`<label class="chk"><input type="radio" name="act" value="${x[0]}" ${a===x[0]?'checked':''}><span>${T(x[1],x[2])}</span></label>`).join('')}</div><div id="actOut"></div>`)};
+AFTER.health=()=>{const show=()=>{const a=ACTIONS.find(x=>x[0]===store.get('action',''));$('actOut').innerHTML=a?`<div class="ok">${T('Your action:','您的行动：')} <b>${T(a[1],a[2])}</b>. ${T('Saved for your doctor-visit summary.','已保存到就诊摘要。')}</div>`:''};show();$('acts').onchange=e=>{store.set('action',e.target.value);show()}};
+
+/* ---------- 7. Myths ---------- */
+const MYTHS=[
+ ['HRT always causes breast cancer.','激素治疗必然导致乳腺癌。','Combined HRT carries a small increase in risk linked to how long it is used; oestrogen alone causes little or no change. For many women the absolute risk is small, and it should be weighed against symptom relief.','联合激素治疗会轻度增加风险，与使用时间长短相关；单用雌激素几乎不改变风险。对许多女性而言绝对风险很小，应与症状缓解一并权衡。'],
+ ['I need a blood test to know if I am in menopause.','需要验血才能知道是否进入更年期。','Not if you are 45 or older with typical symptoms. Tests help when symptoms start before 45.','如果您45岁以上且症状典型，则不需要。45岁前出现症状时，检查才有帮助。'],
+ ['Irregular periods mean I cannot get pregnant.','月经不规则就不会怀孕。','Pregnancy is still possible. Use contraception until 2 years after your last period if under 50, or 1 year if 50 or over.','仍有可能怀孕。50岁前须避孕至末次月经后2年，50岁或以上至1年后。'],
+ ['"Bioidentical" compounded hormones are safer and more natural.','定制配制的"生物同质"激素更安全、更天然。','Compounded products are unregulated, and their dose and purity are uncertain. Regulated body-identical estradiol and micronised progesterone are available.','配制产品不受监管，剂量和纯度不确定。市面上已有受监管的体同性雌二醇和微粒化黄体酮。'],
+ ['HRT must be stopped after 5 years.','激素治疗满5年必须停止。','There is no fixed limit. Review the benefits and risks with your doctor at least once a year.','没有固定期限。至少每年与医生评估一次获益与风险。'],
+ ['Vaginal dryness is just ageing; nothing can be done.','阴道干涩只是衰老，无法改善。','It is common and treatable. Low-dose vaginal oestrogen is effective and can be used long term by most women.','这很常见且可以治疗。低剂量阴道雌激素有效，大多数女性可长期使用。'],
+ ['Herbal remedies are safe because they are natural.','草药天然，所以安全。','Evidence for most is weak or inconsistent. St John’s wort interacts with many medicines, and black cohosh has been linked to liver problems.','大多数草药证据薄弱或不一致。圣约翰草与许多药物相互作用，黑升麻曾与肝脏问题有关。'],
+ ['HRT protects against heart disease and dementia.','激素治疗能预防心脏病和失智症。','Do not start it for these reasons. Its proven roles are symptom relief and bone protection.','不应为此开始激素治疗。其已证实的作用是缓解症状和保护骨骼。'],
+ ['Joint aches cannot be due to menopause.','关节酸痛不可能与更年期有关。','Muscle and joint aches are among the commonest symptoms reported by women in Asia. Other causes should still be considered.','肌肉和关节酸痛是亚洲女性最常报告的症状之一，但仍应考虑其他原因。']];
+VIEWS.myths=()=>card(T('Myths and facts','误区与事实'),`<p class="muted">${T('Tap a card to see the fact.','点击卡片查看事实。')} <span id="mScore"></span></p><div class="grid">${MYTHS.map((m,i)=>`<div class="flip"><button type="button" aria-expanded="false" data-m="${i}"><div class="q">“${T(m[0],m[1])}”</div><div class="hint">${T('Myth or fact? Tap to reveal','误区还是事实？点击查看')}</div></button></div>`).join('')}</div>`);
+AFTER.myths=()=>{let seen=new Set();document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{const m=MYTHS[+b.dataset.m];const open=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!open);
+ b.innerHTML=open?`<div class="q">“${T(m[0],m[1])}”</div><div class="hint">${T('Myth or fact? Tap to reveal','误区还是事实？点击查看')}</div>`:`<div class="q">${T('Myth.','误区。')}</div><p style="margin:.3rem 0 0">${T(m[2],m[3])}</p>`;seen.add(b.dataset.m);$('mScore').textContent=`${seen.size}/${MYTHS.length} ${T('explored','已查看')}`})};
+
+/* ---------- 8. Doctor visit ---------- */
+VIEWS.visit=()=>{const v=store.get('visit',{});return card(T('Prepare for your doctor visit','准备就诊'),
+ `<p class="muted">${T('Your answers from the other sections are collected below. Add your concerns, then copy or print the summary to bring along.','其他部分的答案已汇总于下方。补充您的问题后，复制或打印摘要带去就诊。')}</p>
+ <label for="vC">${T('My main concern','我最关心的问题')}</label><textarea id="vC" placeholder="${T('What bothers you most and how it affects work, sleep, family or relationships','最困扰您的问题，以及对工作、睡眠、家庭或伴侣关系的影响')}">${esc(v.c||'')}</textarea>
+ <label for="vM">${T('Medicines and supplements I take','我正在使用的药物和保健品')}</label><textarea id="vM" style="min-height:60px">${esc(v.m||'')}</textarea>
+ <label for="vQ">${T('Questions for my doctor','想问医生的问题')}</label><textarea id="vQ">${esc(v.q||T('Could my symptoms have another cause?\nWhich treatment choices fit my health history?\nWhat are the absolute benefits and risks for someone like me?\nDo I still need contraception?\nWhen should we review how treatment is going?','我的症状是否可能由其他原因引起？\n根据我的病史，有哪些治疗选择？\n对像我这样的人，绝对获益和风险是多少？\n我是否仍需避孕？\n何时复查治疗效果？'))}</textarea>
+ <button class="btn" id="vBuild">${T('Update summary','更新摘要')}</button>`)+card(T('Your summary','您的摘要'),`<pre id="summary"></pre><div class="noprint"><button class="btn" id="vCopy">${T('Copy summary','复制摘要')}</button><button class="btn alt" id="vPrint">${T('Print','打印')}</button><span id="vMsg" class="small muted" role="status"></span></div><p class="small muted">${T('Nothing is sent anywhere. Clear your browser data or use the delete buttons to remove entries.','任何资料都不会被发送。清除浏览器数据或使用删除按钮即可移除记录。')}</p>`)};
+function summary(){const L=[];const v=store.get('visit',{});
+ L.push(T('MENOPAUSE CONSULTATION NOTES','更年期就诊笔记')+' · '+today());
+ const s=store.get('stage',null);if(s&&s.age){const age={u40:T('under 40','40岁以下'),'40':'40–44','45':'45–49','50':'50–54','55':T('55+','55岁以上')}[s.age];
+  const per={reg:T('regular','规律'),chg:T('changed','有变化'),gap:T('no period 2–11 months','停经2–11个月'),none:T('no period 12+ months','停经12个月以上'),na:T('cannot tell (hysterectomy or hormonal contraception)','无法判断（子宫切除或激素避孕）')}[s.per]||'-';
+  L.push('',T('Age group: ','年龄组：')+age+T('; periods: ','；月经：')+per+T('; symptoms: ','；症状：')+(s.sym==='y'?T('yes','有'):T('no','无')))}
+ const sn=store.get('snaps',[]).slice(-1)[0];if(sn){L.push('',T('Symptom snapshot (','症状速评（')+sn.d+T(', 0 none – 4 very severe):','，0无 – 4极重）：'));SYM.forEach(x=>{if(sn.r[x[0]]>0)L.push('  - '+T(x[2],x[3])+': '+T(LV[sn.r[x[0]]][0],LV[sn.r[x[0]]][1]))})}
+ const j=store.get('journal',[]);if(j.length){const l=j.slice(-14),avg=f=>(l.reduce((a,e)=>a+f(e),0)/l.length).toFixed(1);L.push('',T('Journal, last ','日记，最近')+l.length+T(' entries: ',' 条：')+T('hot flushes/day ','每日潮热 ')+avg(e=>e.h)+T(', sleep ','，睡眠 ')+avg(e=>e.s)+'/10'+T(', daily-life effect ','，生活影响 ')+avg(e=>e.i)+'/10'+T(', night sweats on ','，盗汗 ')+l.filter(e=>e.n).length+T(' nights',' 晚'))}
+ const f=store.get('flags',{});const on=FLAGS.filter(x=>f[x[0]]);if(on.length){L.push('',T('Health history points to discuss:','需讨论的健康背景：'));on.forEach(x=>L.push('  - '+T(x[1],x[2])))}
+ const a=ACTIONS.find(x=>x[0]===store.get('action',''));if(a)L.push('',T('My health action: ','我的健康行动：')+T(a[1],a[2]));
+ if(v.c)L.push('',T('Main concern: ','主要问题：')+v.c);if(v.m)L.push('',T('Medicines and supplements: ','药物和保健品：')+v.m);if(v.q)L.push('',T('Questions:','问题：'),v.q);
+ return L.join('\n')}
+AFTER.visit=()=>{const upd=()=>{store.set('visit',{c:$('vC').value,m:$('vM').value,q:$('vQ').value});$('summary').textContent=summary()};$('summary').textContent=summary();
+ $('vBuild').onclick=upd;['vC','vM','vQ'].forEach(id=>$(id).addEventListener('change',upd));
+ $('vCopy').onclick=async()=>{upd();const t=$('summary').textContent;let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(e){try{const r=document.createRange();r.selectNodeContents($('summary'));const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand('copy')}catch(e2){}}
+  $('vMsg').textContent=ok?T(' Copied.',' 已复制。'):T(' Select the text above and copy it.',' 请选择上方文字后复制。')};
+ $('vPrint').onclick=()=>{upd();try{window.print()}catch(e){$('vMsg').textContent=T(' Printing is not available here; copy the text instead.',' 此处无法打印，请改为复制文字。')}}};
+
+/* ---------- Evidence ---------- */
+function evidence(){return `<h2>${T('Evidence, privacy and help','证据、隐私与求助')}</h2>
+ <p>${T('Recommendations are based mainly on NICE guideline NG23 (Menopause: identification and management), The Menopause Society position statements, the Asia-Pacific Menopause Federation consensus, FSRH guidance on contraception after 40, and NHS medicine guides. The 2026 Science review informs the healthy-ageing framing, not treatment rules.','建议主要依据英国NICE NG23指南（更年期：识别与管理）、北美更年期学会立场声明、亚太更年期联盟共识、英国性与生殖健康学院关于40岁以上女性避孕的指引及英国NHS药物指南。2026年《Science》综述用于健康老龄化框架，而非治疗规则。')}</p>
+ <ul class="small">
+ <li><a href="https://www.nice.org.uk/guidance/ng23/chapter/Recommendations" target="_blank" rel="noopener">NICE NG23</a></li>
+ <li><a href="https://menopause.org/professional-resources/position-statements" target="_blank" rel="noopener">The Menopause Society: position statements</a></li>
+ <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12070119/" target="_blank" rel="noopener">Asia-Pacific consensus (2024)</a></li>
+ <li><a href="https://www.fsrh.org/Public/Documents/fsrh-guideline-contraception-for-women-aged-over-40-years-2017.aspx" target="_blank" rel="noopener">FSRH: Contraception for women aged over 40</a></li>
+ <li><a href="https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/" target="_blank" rel="noopener">NHS: HRT medicine guides</a></li>
+ <li><a href="https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due" target="_blank" rel="noopener">FDA: fezolinetant liver safety warning</a></li>
+ <li><a href="https://spj.science.org/doi/abs/10.1126/science.aeg5004" target="_blank" rel="noopener">Gravelsins et al., Science (2026)</a></li></ul>
+ <h3>${T('Help in Malaysia','马来西亚求助热线')}</h3><div class="help"><div><b>999</b>${T('Emergency','紧急求助')}</div><div><b>15555</b>${T('Talian HEAL, Ministry of Health mental health support','Talian HEAL，卫生部心理健康支持热线')}</div><div><b>03-7627 2929</b>${T('Befrienders Kuala Lumpur, 24 hours','Befrienders 吉隆坡，24小时')}</div></div>
+ <p class="small muted">${T('Privacy: nothing you enter is sent to a server. Entries are kept only in this browser on this device. This is an educational prototype; content needs clinical and bilingual review before wide public use.','隐私：您输入的任何内容都不会发送到服务器，仅保存在本设备的浏览器中。本网站为教育原型，广泛公开前须经临床及双语审核。')}</p>`}
+render();
+</script>
+</body>
+</html>
